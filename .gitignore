@@ -1,0 +1,22 @@
+# 运行时生成的配置、缓存与凭据（不要提交）
+git_upload_cfg.json
+gh_test_config.json
+gh_recipe_cache.json
+schematic_config.json
+player_config
+sort_config.lua
+sort_homes.lua
+recipes.json
+autocraft_config.json
+recipe.json
+front_marker
+heading_state
+unbox_state
+ptrack.cfg
+visit_log.txt
+visitor_log.txt
+*.log
+__pycache__/
+node_modules/
+.DS_Store
+Thumbs.db
