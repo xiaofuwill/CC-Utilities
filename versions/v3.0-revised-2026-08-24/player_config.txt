@@ -1,0 +1,13 @@
+{
+  admin = {
+    "QiuYuan_",
+    "FFFawa",
+  },
+  pollInterval = 1,
+  leaveGrace = 1,
+  registered = {
+    "FFFawa"
+  },
+  range = 256,
+  blacklist = {},
+}
