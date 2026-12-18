@@ -1,0 +1,2 @@
+828fc6bed903e9d729a7eec83a7374a74d53e62da483ad14922ac3408adceb38  originals/inspectPackage.lua
+828fc6bed903e9d729a7eec83a7374a74d53e62da483ad14922ac3408adceb38  versions/snapshot-2026-08-30/inspectPackage.lua
