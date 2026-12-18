@@ -1,0 +1,2 @@
+545f8366b17f5bf1cd7372dfc9110a71c6e3f46a4d50279e4718961a877227b2  originals/海龟项目汇总/auto_craft/电脑/startup.lua
+545f8366b17f5bf1cd7372dfc9110a71c6e3f46a4d50279e4718961a877227b2  versions/snapshot-2026-08-10/startup.lua
