@@ -1,0 +1,5 @@
+ac6edac327bdaac94b9483dccba09d0ca68dc10310ba0c9b012ac3d2fdef8842  originals/海龟项目汇总/前方拾取海龟.zip
+d9d546b349044de4c6eaa67c9942208add10af6f8602c89969e3b83e0cb9a396  originals/海龟项目汇总/前方拾取海龟/front-pickup/pickup.lua
+e3dcc72562f33e7a617f8d6fe16def812c58dec28d6778cae424d712cf460529  originals/海龟项目汇总/前方拾取海龟/front-pickup/startup.lua
+d9d546b349044de4c6eaa67c9942208add10af6f8602c89969e3b83e0cb9a396  versions/snapshot-2026-11-17/pickup.lua
+e3dcc72562f33e7a617f8d6fe16def812c58dec28d6778cae424d712cf460529  versions/snapshot-2026-11-17/startup.lua
